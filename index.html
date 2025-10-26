@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Registration System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body style="background-color: blueviolet;">
+  <div class="container">
+    <h1 style="background-color: blueviolet; color: aliceblue; border-radius: 12px; padding: 10px;">Student Registration System</h1>
+    <p>Register students and manage records with edit and delete.</p>
+
+    <form id="studentForm">
+      <input type="text" id="name" placeholder="Student Name" required />
+      <input type="number" id="studentId" placeholder="Student ID" required />
+      <input type="email" id="email" placeholder="Email" required />
+      <input
+        type="tel"
+        id="contact"
+        placeholder="Contact Number"
+        pattern="[0-9]{10,}"
+        title="Please enter at least 10 digits"
+        required
+      />
+      <button type="submit">Register</button>
+    </form>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Student ID</th>
+          <th>Email</th>
+          <th>Contact</th>
+          <th>Edit</th>
+          <th>Delete</th>
+        </tr>
+      </thead>
+      <tbody id="studentTableBody"></tbody>
+    </table>
+  </div>
+
+<script src="index.js"></script>
+</body>
+</html>
